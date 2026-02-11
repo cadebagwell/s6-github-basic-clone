@@ -1,3 +1,7 @@
 Multiple things can happen at once through branches
 I can go back and fix mistakes in different ways
 Whatever's in a file can be changed through GitBash
+
+Github has open-source code
+Projects in Github can be cloned for my editing
+Most popular of its kind
