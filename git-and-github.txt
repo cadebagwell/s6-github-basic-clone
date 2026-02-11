@@ -1,0 +1,3 @@
+Multiple things can happen at once through branches
+I can go back and fix mistakes in different ways
+Whatever's in a file can be changed through GitBash
